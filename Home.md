@@ -1,0 +1,1 @@
+Zap is a modular all-in-one Discord bot.
